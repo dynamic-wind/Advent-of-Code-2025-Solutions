@@ -28,16 +28,12 @@ for j = 1, columns do
         s = 1;
     end
     for i = 1, rows do
-        -- io.write(numbers[(i-1)*columns + j]);
-        -- io.write(" ");
         if op == "+" then
             s = s + numbers[(i-1)*columns + j];
         else
             s = s * numbers[(i-1)*columns + j];
         end
     end
-    -- print()
-    -- print(s);
     answer = answer + s;
 end
 
